@@ -186,6 +186,7 @@ target="_blank">this article</a>.
 title="PnCconf Mesa Configuration Wizard" target="_blank"><code>PnCconf</code></a> 
 configuration wizard to configure the spindle. We do not have to do this manually. 
 
+<a id="voltage-measuring"></a>
 ❺ Measuring the output voltage at the <code>TB2</code>'s <code>SPINOUT</code> 
 terminal is fairly straightforward. 
 
